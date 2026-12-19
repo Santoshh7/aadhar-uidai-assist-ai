@@ -148,6 +148,8 @@ The uploaded Aadhaar card was authentic. All checks passed:
 
 ✅ Final Label: Genuine
 
+## DEMO LINK:
+https://aadhar-uidai-assist-ai-hhnzcwhnfngm6zej2okmeh.streamlit.app/
 
 
 ## ⚠️ Caution
